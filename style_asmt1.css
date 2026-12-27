@@ -1,7 +1,7 @@
 /* Colour palette:
    sage #4f7566, pale sage #dcebe3, mist #f4f8f6, text #2f3e39 */
 
-/* ---------- Element selectors ---------- */
+/* Element selectors */
 * {
     box-sizing: border-box;
 }
@@ -126,7 +126,7 @@ footer {
     border-radius: 50%;
 }
 
-/* ---------- ID selectors ---------- */
+/* ID selectors */
 #skills ul {
     display: flex;
     flex-wrap: wrap;
